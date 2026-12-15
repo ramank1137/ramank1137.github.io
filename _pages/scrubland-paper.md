@@ -14,7 +14,7 @@ permalink: /scrubland-paper/
 Raman Kumar<sup>1</sup>, Aatif Nisar Dar<sup>2</sup>, Aaditeshwar Seth<sup>1</sup>  
 *<sup>1</sup>Indian Institute of Technology Delhi, <sup>2</sup>Virginia Tech*
 
-**[Extended version (EarthArXiv)](https://doi.org/10.31223/X5VV62)** · **[Code](https://github.com/ramank1137/Scrubland-Field-Delineation)** · **[Dataset (Zenodo)](https://doi.org/10.5281/zenodo.25161825)** · **[Explore the maps](https://raman-461708.projects.earthengine.app/view/pan-india-lulc-indiasat-v4)** · **[Report an issue](https://github.com/ramank1137/Scrubland-Field-Delineation/issues/new?template=lulc_refinement_request.yml)**
+**[Extended version (arXiv)](https://arxiv.org/abs/2612.21756)** · **[EarthArXiv](https://doi.org/10.31223/X5VV62)** · **[Code](https://github.com/ramank1137/Scrubland-Field-Delineation)** · **[Dataset (Zenodo)](https://doi.org/10.5281/zenodo.25161825)** · **[Explore the maps](https://raman-461708.projects.earthengine.app/view/pan-india-lulc-indiasat-v4)** · **[Report an issue](https://github.com/ramank1137/Scrubland-Field-Delineation/issues/new?template=lulc_refinement_request.yml)**
 
 We produced annual pan-India 10 m LULC maps (IndiaSAT v4) for 2017–2025. They are openly available on Zenodo, can be explored in our Earth Engine application, and are used by [CoRE Stack](https://core-stack.org/) and other organizations for drought monitoring and farm-stress estimation.
 ><div style="background:white; padding:10px; display:block; text-align:center;"> <img src="/assets/img/Google-app.png" alt="Earth Engine application showing the pan-India LULC maps" style="max-width:100%; height:auto;"> </div>
@@ -313,7 +313,7 @@ We thank Tower Research Capital and R Systems for research and travel grants tha
 - **Maps:** annual pan-India 10 m LULC maps for 2017–2025 on [Zenodo](https://doi.org/10.5281/zenodo.25161825), under CC BY 4.0.  
 - **Classes:** 1 Built-up · 2 Water (Kharif) · 3 Water (Kharif + Rabi) · 4 Water (Kharif + Rabi + Zaid) · 5 Croplands · 6 Tree/Forest · 7 Barren Land · 8 Single Kharif · 9 Single Non-Kharif · 10 Double · 11 Triple · 12 Shrub/Scrub · 13 Orchard Plantation  
 - **Code:** [github.com/ramank1137/Scrubland-Field-Delineation](https://github.com/ramank1137/Scrubland-Field-Delineation)  
-- **Extended version** (with the supplementary material): [doi.org/10.31223/X5VV62](https://doi.org/10.31223/X5VV62)
+- **Extended version** (with the supplementary material): [arxiv.org/abs/2612.21756](https://arxiv.org/abs/2612.21756); also on EarthArXiv: [doi.org/10.31223/X5VV62](https://doi.org/10.31223/X5VV62)
 
 # Citation
 
@@ -323,7 +323,7 @@ We thank Tower Research Capital and R Systems for research and travel grants tha
   author    = {Kumar, Raman and Dar, Aatif Nisar and Seth, Aaditeshwar},
   booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence (AAAI-27), AI for Social Impact Track},
   year      = {2027},
-  note      = {Extended version: https://doi.org/10.31223/X5VV62}
+  note      = {Extended version: https://arxiv.org/abs/2612.21756}
 }
 ```
 
